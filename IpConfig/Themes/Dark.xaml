@@ -1,0 +1,29 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Tema scuro: stessi nomi del tema chiaro, cambiano solo i colori -->
+    <SolidColorBrush x:Key="AppBg" Color="#14161B"/>
+    <SolidColorBrush x:Key="PanelBg" Color="#1B1E25"/>
+    <SolidColorBrush x:Key="LineBrush" Color="#2A2E37"/>
+    <SolidColorBrush x:Key="TextBrush" Color="#E8EAEE"/>
+    <SolidColorBrush x:Key="Text2Brush" Color="#C3C8D1"/>
+    <SolidColorBrush x:Key="MutedBrush" Color="#9CA3AF"/>
+    <SolidColorBrush x:Key="FieldBorder" Color="#3A404C"/>
+    <SolidColorBrush x:Key="FieldBg" Color="#14161B"/>
+    <SolidColorBrush x:Key="ChipBg" Color="#272B34"/>
+    <SolidColorBrush x:Key="SegOnBg" Color="#3A404C"/>
+    <SolidColorBrush x:Key="HoverBg" Color="#252932"/>
+    <SolidColorBrush x:Key="SelBg" Color="#1C2A4D"/>
+    <SolidColorBrush x:Key="SelBorder" Color="#36549A"/>
+    <SolidColorBrush x:Key="SelText" Color="#DBE6FF"/>
+    <SolidColorBrush x:Key="OkBg" Color="#123222"/>
+    <SolidColorBrush x:Key="OkText" Color="#86EFAC"/>
+    <SolidColorBrush x:Key="OffBg" Color="#3A1A1A"/>
+    <SolidColorBrush x:Key="OffText" Color="#FCA5A5"/>
+    <SolidColorBrush x:Key="ConsoleBg" Color="#08090C"/>
+    <SolidColorBrush x:Key="ConsoleText" Color="#A7F3D0"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#2563EB"/>
+    <SolidColorBrush x:Key="AccentHover" Color="#1D4ED8"/>
+    <SolidColorBrush x:Key="OnAccent" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="DangerText" Color="#F87171"/>
+    <SolidColorBrush x:Key="ScrollThumb" Color="#3A404C"/>
+</ResourceDictionary>
